@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: How to add a skill to Gemini
+    url: https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/docs/install-gemini-skills.md
+    about: Step-by-step help with uploading a skill.
+  - name: Troubleshooting
+    url: https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/docs/troubleshooting.md
+    about: Quick fixes when a skill does not upload, start, or see your apps.

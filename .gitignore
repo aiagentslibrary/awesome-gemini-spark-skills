@@ -1,0 +1,5 @@
+# Hidden system files. Google says files like these can make a skill upload fail.
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

@@ -1,0 +1,46 @@
+{
+  "categories": [
+    { "folder": "start-here", "title": "🌟 Start Here", "about": "Set up Gemini, stay in control, and plan your day." },
+    { "folder": "google-workspace", "title": "📬 Google Workspace", "about": "Skills for Gmail, Calendar, Drive, Docs, Sheets, Slides, Keep, and Tasks." },
+    { "folder": "business-workflows", "title": "💼 Business Workflows", "about": "Meetings, clients, money papers, projects, and weekly reviews." },
+    { "folder": "creator-workflows", "title": "📣 Creator Workflows", "about": "Content ideas, YouTube research, Canva briefs, and photos." },
+    { "folder": "marketing-growth", "title": "📈 Marketing + Growth", "about": "SEO, AI answers (GEO), competitors, and website numbers." },
+    { "folder": "research-builder", "title": "🔎 Research + Builder", "about": "Research, trips, code, and testing or combining skills." }
+  ],
+  "skills": [
+    { "name": "spark-setup", "folder": "start-here", "job": "Set up Gemini and choose a first skill", "apps": [], "approval": "Low", "level": "Beginner" },
+    { "name": "spark-shared-approval-system", "folder": "start-here", "job": "Add safe approval rules to any task", "apps": [], "approval": "Low", "level": "Beginner" },
+    { "name": "spark-daily-brief", "folder": "start-here", "job": "Get a short plan for today", "apps": ["Calendar", "Gmail", "Tasks", "Keep"], "approval": "Low", "level": "Beginner", "schedule": true },
+
+    { "name": "spark-gmail-command-center", "folder": "google-workspace", "job": "Sort my inbox and draft replies", "apps": ["Gmail", "Calendar", "Tasks"], "approval": "Medium", "level": "Beginner", "schedule": true },
+    { "name": "spark-calendar-planner", "folder": "google-workspace", "job": "Plan my week and find focus time", "apps": ["Calendar", "Tasks"], "approval": "Medium", "level": "Beginner", "schedule": true },
+    { "name": "spark-drive-organizer", "folder": "google-workspace", "job": "Find files and plan a Drive cleanup", "apps": ["Drive"], "approval": "Medium", "level": "Beginner" },
+    { "name": "spark-docs-generator", "folder": "google-workspace", "job": "Turn messy notes into a clean document", "apps": ["Docs", "Drive"], "approval": "Low", "level": "Beginner", "no_app": true },
+    { "name": "spark-sheets-tracker", "folder": "google-workspace", "job": "Make a simple tracker in Sheets", "apps": ["Sheets"], "approval": "Medium", "level": "Beginner", "no_app": true },
+    { "name": "spark-slides-builder", "folder": "google-workspace", "job": "Plan a presentation", "apps": ["Slides", "Docs"], "approval": "Low", "level": "Beginner", "no_app": true },
+    { "name": "spark-keep-tasks-capture", "folder": "google-workspace", "job": "Turn a brain dump into a task list", "apps": ["Keep", "Tasks"], "approval": "Medium", "level": "Beginner", "no_app": true },
+
+    { "name": "spark-meeting-prep", "folder": "business-workflows", "job": "Walk into a meeting prepared", "apps": ["Calendar", "Gmail", "Drive", "Docs"], "approval": "Low", "level": "Beginner", "no_app": true, "schedule": true },
+    { "name": "spark-inbox-to-tasks", "folder": "business-workflows", "job": "Turn emails into tasks", "apps": ["Gmail", "Tasks"], "approval": "Medium", "level": "Beginner", "schedule": true },
+    { "name": "spark-client-intake", "folder": "business-workflows", "job": "Handle a new client inquiry", "apps": ["Gmail", "Sheets", "Calendar", "Contacts"], "approval": "Medium", "level": "Advanced", "no_app": true },
+    { "name": "spark-receipts-invoices", "folder": "business-workflows", "job": "Collect receipts and invoices", "apps": ["Gmail", "Drive", "Sheets"], "approval": "Medium", "level": "Beginner", "schedule": true },
+    { "name": "spark-project-status-report", "folder": "business-workflows", "job": "Report where a project stands", "apps": ["Drive", "Sheets", "Gmail", "Tasks"], "approval": "Low", "level": "Advanced", "no_app": true, "schedule": true, "new": true },
+    { "name": "spark-weekly-ceo-dashboard", "folder": "business-workflows", "job": "Review my whole business week", "apps": ["Gmail", "Calendar", "Tasks", "Sheets"], "approval": "Low", "level": "Advanced", "schedule": true },
+
+    { "name": "spark-content-engine", "folder": "creator-workflows", "job": "Get content ideas, posts, and a calendar", "apps": ["Docs", "Sheets", "YouTube", "Canva"], "approval": "Low", "level": "Beginner", "no_app": true, "schedule": true },
+    { "name": "spark-youtube-research", "folder": "creator-workflows", "job": "Research YouTube videos and gaps", "apps": ["YouTube", "Docs", "Sheets"], "approval": "Low", "level": "Beginner", "no_app": true },
+    { "name": "spark-canva-creative-brief", "folder": "creator-workflows", "job": "Write a design brief for Canva", "apps": ["Canva", "Docs"], "approval": "Low", "level": "Beginner", "no_app": true },
+    { "name": "spark-photos-asset-finder", "folder": "creator-workflows", "job": "Find the right photo in Google Photos", "apps": ["Photos"], "approval": "Low", "level": "Beginner" },
+
+    { "name": "spark-seo-geo-content-audit", "folder": "marketing-growth", "job": "Help a page get found in search and AI answers", "apps": ["Docs", "Sheets"], "approval": "Low", "level": "Beginner", "no_app": true, "new": true },
+    { "name": "spark-competitor-watch", "folder": "marketing-growth", "job": "See what changed at my competitors", "apps": ["Sheets", "Docs"], "approval": "Low", "level": "Advanced", "no_app": true, "schedule": true, "new": true },
+    { "name": "spark-analytics-report", "folder": "marketing-growth", "job": "Understand my website numbers", "apps": ["Analytics", "Sheets", "Docs"], "approval": "Low", "level": "Advanced", "no_app": true, "schedule": true, "new": true },
+
+    { "name": "spark-research-brief", "folder": "research-builder", "job": "Research a question with sources", "apps": ["Docs", "Drive"], "approval": "Low", "level": "Beginner", "no_app": true },
+    { "name": "spark-maps-trip-planner", "folder": "research-builder", "job": "Plan a trip day by day", "apps": ["Maps", "Calendar", "Docs"], "approval": "Low", "level": "Beginner", "no_app": true },
+    { "name": "spark-github-repo-analyst", "folder": "research-builder", "job": "Understand a GitHub repo", "apps": ["GitHub", "Docs"], "approval": "Low", "level": "Advanced", "chat_only": true },
+    { "name": "spark-ai-measurement-report", "folder": "research-builder", "job": "See what an AI score really checked", "apps": ["Docs", "Sheets"], "approval": "Low", "level": "Advanced", "no_app": true, "new": true },
+    { "name": "spark-skill-reviewer", "folder": "research-builder", "job": "Check a skill before I use it", "apps": [], "approval": "Low", "level": "Advanced", "no_app": true, "new": true },
+    { "name": "spark-workflow-coordinator", "folder": "research-builder", "job": "Combine several skills into one job", "apps": ["Docs"], "approval": "Medium", "level": "Advanced", "no_app": true, "new": true }
+  ]
+}

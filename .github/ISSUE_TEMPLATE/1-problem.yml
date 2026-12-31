@@ -1,0 +1,46 @@
+name: Something did not work
+description: A skill gave a wrong result, did not start, or a guide is out of date.
+title: "[Problem] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling us! Please leave out names, emails, passwords, and other private details.
+  - type: input
+    id: skill
+    attributes:
+      label: Which skill or page?
+      placeholder: spark-daily-brief
+    validations:
+      required: true
+  - type: textarea
+    id: asked
+    attributes:
+      label: What did you ask Gemini?
+      placeholder: Paste your prompt without private details.
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened, and what did you want instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did you use it?
+      options:
+        - A Gemini chat
+        - A Gemini task
+        - A schedule
+        - Another AI tool
+        - I was only reading the guide
+    validations:
+      required: true
+  - type: input
+    id: apps
+    attributes:
+      label: Which apps were connected?
+      placeholder: Gmail and Calendar, or none

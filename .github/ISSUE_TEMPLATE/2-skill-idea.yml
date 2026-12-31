@@ -1,0 +1,45 @@
+name: Suggest a skill
+description: Tell us about a job you would like Gemini to help with.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: job
+    attributes:
+      label: What job do you do again and again?
+      description: Describe the problem, not the solution.
+      placeholder: Every Friday I look for emails that nobody answered.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What would a great result look like?
+      placeholder: A short table with the person, the subject, and how many days have passed.
+    validations:
+      required: true
+  - type: input
+    id: apps
+    attributes:
+      label: Which apps would it use?
+      placeholder: Gmail and Sheets, or none
+  - type: dropdown
+    id: made
+    attributes:
+      label: Is this about a tool you made, sell, or work for?
+      description: That is fine. We only want to know.
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true
+  - type: dropdown
+    id: tested
+    attributes:
+      label: Have you tried this in Gemini?
+      options:
+        - Not yet
+        - Yes, with made-up data
+        - Yes, with real apps connected
+    validations:
+      required: true
