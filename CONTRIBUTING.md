@@ -1,74 +1,77 @@
 # Contributing to Awesome Gemini Spark Skills
 
-Contributions are welcome, but this repo should stay simple, practical, and easy to scan.
+Ideas, fixes, and new skills are welcome. This library should stay simple, practical, and easy to scan.
 
-## How to Contribute
+## Three Ways to Help
 
-1. Open an issue with your skill idea, or fork the repo.
-2. Add one focused skill or one focused improvement.
-3. Use a clear folder name and one `SKILL.md` file.
-4. Open a pull request for review.
+1. **Tell us about a problem.** [Open an issue](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/issues/new/choose) and say what you typed and what went wrong.
+2. **Suggest a skill.** Describe the job, not the solution. "I lose track of who owes me a reply" is a great start.
+3. **Send a change.** Follow the steps below.
 
-Maintainers review changes before they are merged. Do not add yourself as a collaborator unless you want someone to have direct write access.
+You do not need to know how to code.
 
-## Good Skill Guidelines
+## Is It a Good Fit?
 
-A good skill should be:
+A good skill:
 
-- Specific enough to be useful
-- Beginner-friendly
-- Clear about which apps or connectors it uses
-- Safe by default
-- Explicit about what requires approval
-- Easy to copy and test
+- Does **one job** that people do again and again
+- Does something Gemini would not do well without it
+- Is not already covered by a skill here. Improving one is better than adding a twin
+- Uses only features Google lists. See [compatibility](docs/compatibility.md)
+- Asks before it sends, changes, shares, or deletes anything
 
-## Required Skill Format
+We say no to skills that send people to a paid product, collect private data, get around a website's rules, or pretend to be someone else.
 
-Each skill should live in its own folder:
+**Is it about a tool you made or work for?** That is fine. Please tell us. The skill has to be useful without buying anything, and we may write it in a general way.
 
-```text
-skills/category/skill-name/SKILL.md
-```
+## Add a Skill
 
-Use this structure:
+1. Copy the [template](docs/skill-template.md) to `skills/category/spark-your-skill/SKILL.md`. The folder name and the `name:` must match.
+2. Fill in every section, in the same order.
+3. Add one line to [`scripts/catalog.json`](scripts/catalog.json).
+4. Update every list:
 
-```md
----
-name: skill-name
-description: Short description with natural keywords and trigger phrases.
----
+   ```bash
+   python3 scripts/build_index.py
+   ```
 
-# ✅ Your Skill Name
+5. Check your work:
 
-## Main Goal
-## Persona
-## Tone
-## If the User Says “Hi” or Starts Vaguely
-## If the User Gives a Clear Request
-## Connected Apps Used
-## Approval Rules
-## Workflow Process
-## Required Output Format
-## Final Standard
-```
+   ```bash
+   python3 scripts/check_skills.py
+   ```
 
-## Approval Rules
+6. Run [the five tests](docs/testing-skills.md).
+7. Open a pull request, and say what you tested and what you did not.
 
-Every skill should ask approval before:
+The scripts need Python 3 and nothing else. If you cannot run them, open the pull request anyway. GitHub runs the check for you.
 
-- Sending messages
-- Editing or deleting files
-- Sharing files externally
-- Creating or changing calendar events
-- Posting publicly
-- Spending money
-- Booking reservations
-- Changing permissions or settings
+## Change a Skill
+
+- Keep what already works. Change the part with the problem.
+- Do not rename a skill or move its folder. People have saved those links.
+- Add a line to the [changelog](CHANGELOG.md).
+
+## Writing Style
+
+- Short sentences and everyday words. Write for a smart beginner.
+- Say what to do, not only what to avoid.
+- Name the exact app and the exact action.
+- Use made-up names and data in examples. Never use a real person's details.
+- No promises like "guaranteed" or "100% safe".
+- When Google changes something, link to Google's page and add the date you checked.
 
 ## Pull Request Checklist
 
-- [ ] The skill is useful and specific.
-- [ ] The file uses clean Markdown.
-- [ ] The skill includes connected apps used.
-- [ ] The skill includes approval rules.
-- [ ] No fake claims, fake data, or unsupported integrations were added.
+- [ ] The skill does one clear job, and no other skill does it already.
+- [ ] The description says what it does, then "Use when".
+- [ ] It says what to do when an app or a fact is missing.
+- [ ] The approval rules cover every action it could take.
+- [ ] Nothing in it is invented, private, or unsupported by Google.
+- [ ] `python3 scripts/check_skills.py` passes.
+
+By contributing, you agree that your work is shared under this project's [license](LICENSE). Please also read the [code of conduct](CODE_OF_CONDUCT.md).
+
+---
+
+Back to [Gemini Spark Skills Library](README.md).

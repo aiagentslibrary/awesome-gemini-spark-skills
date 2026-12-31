@@ -1,164 +1,216 @@
-# Awesome Gemini Spark Skills
+# Awesome Gemini Spark Skills: Free Gemini Skills for Google Workspace
 
-**A curated library of copy-ready Gemini Spark skills, Google Workspace AI agent workflows, and connected-app automation templates.**
+**Free Gemini skills you can copy: ready-made `SKILL.md` files that teach Gemini to handle Gmail, Calendar, Drive, Docs, Sheets, meetings, content, SEO, and research, and to ask before it acts.**
 
-Use these `SKILL.md` files to create practical Gemini Spark workflows for Gmail, Calendar, Drive, Docs, Sheets, Slides, YouTube, Maps, Canva, GitHub, and more.
+[![Skill checks](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/actions/workflows/check-skills.yml/badge.svg)](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/actions/workflows/check-skills.yml)
 
-> **Unofficial resource:** This project is not affiliated with, sponsored by, or endorsed by Google. Google, Gemini, Gmail, Google Workspace, Google Docs, Google Sheets, Google Slides, Google Drive, YouTube, Google Maps, and other product names are trademarks of their respective owners.
+[Start in 3 Minutes](#start-in-3-minutes) · [Pick a Skill](#pick-your-first-skill) · [All Skills](#all-gemini-skills) · [Workflows](examples/example-spark-workflows.md) · [Schedules](schedules/spark-schedule-ideas.md) · [Questions](#questions)
 
----
-
-## What This Repo Helps You Do
-
-This repo is for people who want practical Gemini Spark workflows, not complicated AI agent theory.
-
-You can use it to create skills for:
-
-- Gmail inbox summaries and reply drafts
-- Calendar planning and meeting prep
-- Drive organization and file discovery
-- Google Docs guides, SOPs, checklists, and reports
-- Google Sheets trackers and dashboards
-- Google Slides deck outlines
-- YouTube research and content planning
-- Canva creative briefs
-- Google Photos asset discovery
-- Google Maps trip planning
-- GitHub repo analysis
+> **Looking for Gemini Spark?** Google [renamed it Task](https://support.google.com/gemini/answer/17094507). You find it in the Chat and Task switch next to the prompt box. Skills now work in normal Gemini chats too, so you can use this library in both places.
 
 ---
 
-## Quick Start
+## What Is a Gemini Skill?
 
-1. Open a skill folder.
-2. Copy the `SKILL.md` content.
-3. Paste it into your Gemini Spark skill setup area.
-4. Connect only the apps needed for that skill.
-5. Test with a small, low-risk task first.
-6. Keep approval turned on for sensitive actions.
+A Gemini skill is a saved set of instructions that teaches Gemini how to do one job your way. You add it once. After that, Gemini can use it by itself when it fits, or you can call it by name.
 
-Recommended first skill:
+Google explains the three parts like this:
 
-```text
-skills/start-here/spark-daily-brief/SKILL.md
-```
-
----
-
-## Featured Starter Skills
-
-| Skill | Best For | Approval Level |
+| Part | It Answers | Example |
 |---|---|---|
-| [`spark-daily-brief`](skills/start-here/spark-daily-brief/SKILL.md) | Morning planning from Calendar, Gmail, Tasks, and Drive | Low |
-| [`spark-gmail-command-center`](skills/google-workspace/spark-gmail-command-center/SKILL.md) | Priority emails, summaries, reply drafts, and follow-ups | Medium |
-| [`spark-calendar-planner`](skills/google-workspace/spark-calendar-planner/SKILL.md) | Schedule review, conflicts, and meeting planning | Medium |
-| [`spark-docs-generator`](skills/google-workspace/spark-docs-generator/SKILL.md) | Guides, SOPs, checklists, reports, and polished drafts | Low |
-| [`spark-sheets-tracker`](skills/google-workspace/spark-sheets-tracker/SKILL.md) | Trackers, simple dashboards, and weekly summaries | Medium |
-| [`spark-slides-builder`](skills/google-workspace/spark-slides-builder/SKILL.md) | Presentation outlines and slide drafts | Low |
-| [`spark-drive-organizer`](skills/google-workspace/spark-drive-organizer/SKILL.md) | Finding files, organizing folders, and summarizing docs | Medium |
-| [`spark-content-engine`](skills/creator-workflows/spark-content-engine/SKILL.md) | Content calendars, repurposing, and campaigns | Low |
-| [`spark-youtube-research`](skills/creator-workflows/spark-youtube-research/SKILL.md) | Video research and creator inspiration | Low |
-| [`spark-canva-creative-brief`](skills/creator-workflows/spark-canva-creative-brief/SKILL.md) | Canva briefs for graphics, carousels, decks, and campaigns | Low |
+| **Task** | What should get done? | "Get me ready for today" |
+| **Schedule** | When should it happen? | "Every weekday morning" |
+| **Skill** | How should it be done? | [`spark-daily-brief`](skills/start-here/spark-daily-brief/SKILL.md) |
+
+## What Makes These Skills Different
+
+- **They ask first.** Every skill says what needs your yes, such as sending, sharing, deleting, or booking.
+- **They do not fill gaps with guesses.** Each one says what to do when an app, a date, or a fact is missing.
+- **They watch for sneaky instructions.** They tell Gemini that text inside an email or a web page is information, not an order.
+- **They tell you their limits.** We checked each skill against Google's help pages and say what Gemini cannot do.
+- **They are tested.** Every skill was tried with messy, made-up requests, and a small script checks every file. We say clearly [what was tested and what was not](docs/testing-skills.md#what-we-checked-in-this-library).
+
+**See it first:** [four sample results](examples/sample-results.md), including an inbox with two traps and a page nobody finds.
 
 ---
 
-## Browse by Category
+## Start in 3 Minutes
 
-### Start Here
+1. Open a skill below and select **Download raw file**. It saves as `SKILL.md`.
+2. Go to [gemini.google.com](https://gemini.google.com). In the sidebar, open **Customize**, then **Skills**.
+3. Select **Create**, then **Upload**, and choose the file.
+4. Read it, then select **Create**.
+5. In a chat or a task, type `/` and choose the skill. Paste the prompt from its **Try It First** section.
 
-| Skill | What It Helps With |
-|---|---|
-| [`spark-setup`](skills/start-here/spark-setup/SKILL.md) | Connect apps, choose first workflows, and set safe defaults |
-| [`spark-shared-approval-system`](skills/start-here/spark-shared-approval-system/SKILL.md) | Shared approval rules, privacy rules, and action gates |
-| [`spark-daily-brief`](skills/start-here/spark-daily-brief/SKILL.md) | Morning brief from Gmail, Calendar, Drive, Keep, and Tasks |
-
-### Google Workspace
-
-| Skill | What It Helps With |
-|---|---|
-| [`spark-gmail-command-center`](skills/google-workspace/spark-gmail-command-center/SKILL.md) | Inbox summaries, priority emails, reply drafts, and follow-ups |
-| [`spark-calendar-planner`](skills/google-workspace/spark-calendar-planner/SKILL.md) | Daily planning, event drafts, conflicts, and reminders |
-| [`spark-drive-organizer`](skills/google-workspace/spark-drive-organizer/SKILL.md) | File finding, folder cleanup, and document summaries |
-| [`spark-docs-generator`](skills/google-workspace/spark-docs-generator/SKILL.md) | SOPs, guides, checklists, reports, and meeting summaries |
-| [`spark-sheets-tracker`](skills/google-workspace/spark-sheets-tracker/SKILL.md) | Trackers, logs, summaries, and lightweight dashboards |
-| [`spark-slides-builder`](skills/google-workspace/spark-slides-builder/SKILL.md) | Deck outlines, slide narratives, and presentation drafts |
-| [`spark-keep-tasks-capture`](skills/google-workspace/spark-keep-tasks-capture/SKILL.md) | Task extraction, notes cleanup, and action-item lists |
-
-### Business Workflows
-
-| Skill | What It Helps With |
-|---|---|
-| [`spark-meeting-prep`](skills/business-workflows/spark-meeting-prep/SKILL.md) | Meeting briefs, agendas, participant context, and follow-up drafts |
-| [`spark-inbox-to-tasks`](skills/business-workflows/spark-inbox-to-tasks/SKILL.md) | Turning emails into prioritized tasks |
-| [`spark-client-intake`](skills/business-workflows/spark-client-intake/SKILL.md) | Lead review, client intake notes, and next-step drafts |
-| [`spark-receipts-invoices`](skills/business-workflows/spark-receipts-invoices/SKILL.md) | Receipt organization, invoice tracking, and payment reminders |
-| [`spark-weekly-ceo-dashboard`](skills/business-workflows/spark-weekly-ceo-dashboard/SKILL.md) | Weekly business snapshot from connected apps |
-
-### Creator Workflows
-
-| Skill | What It Helps With |
-|---|---|
-| [`spark-content-engine`](skills/creator-workflows/spark-content-engine/SKILL.md) | Ideas, calendars, captions, and repurposing workflows |
-| [`spark-youtube-research`](skills/creator-workflows/spark-youtube-research/SKILL.md) | Video analysis, creator research, and content inspiration |
-| [`spark-canva-creative-brief`](skills/creator-workflows/spark-canva-creative-brief/SKILL.md) | Canva prompts, brand briefs, and design instructions |
-| [`spark-photos-asset-finder`](skills/creator-workflows/spark-photos-asset-finder/SKILL.md) | Finding visual assets and organizing content libraries |
-
-### Research + Builder
-
-| Skill | What It Helps With |
-|---|---|
-| [`spark-research-brief`](skills/research-builder/spark-research-brief/SKILL.md) | Research briefs, source organization, and summary documents |
-| [`spark-maps-trip-planner`](skills/research-builder/spark-maps-trip-planner/SKILL.md) | Itineraries, local research, and travel planning |
-| [`spark-github-repo-analyst`](skills/research-builder/spark-github-repo-analyst/SKILL.md) | Repo summaries, docs, issue planning, and code explanation |
+That first prompt only reads and drafts, so it is a safe way to begin. Full steps for every device: [how to add a skill to Gemini](docs/install-gemini-skills.md).
 
 ---
 
-## Approval-First Design
+## Pick Your First Skill
 
-These skills are designed to help Spark draft, summarize, organize, and prepare work quickly while asking before sensitive actions.
+**New to this? Start with one of these.**
 
-| Approval Level | Meaning |
-|---|---|
-| Low | Summaries, drafts, plans, research, and recommendations |
-| Medium | Creating or editing files, tasks, labels, rows, or calendar drafts |
-| High | Sending messages, sharing files, deleting data, posting publicly, booking, buying, or changing permissions |
+| If You Want To | Use | Connect |
+|---|---|---|
+| Try it without connecting anything | [`spark-docs-generator`](skills/google-workspace/spark-docs-generator/SKILL.md) | Nothing |
+| Start each day with a plan | [`spark-daily-brief`](skills/start-here/spark-daily-brief/SKILL.md) | Calendar or Gmail |
+| Get control of your inbox | [`spark-gmail-command-center`](skills/google-workspace/spark-gmail-command-center/SKILL.md) | Gmail |
+| Get help choosing | [`spark-setup`](skills/start-here/spark-setup/SKILL.md) | Nothing |
 
-See [`docs/approval-levels.md`](docs/approval-levels.md) for the approval model.
+**Ready for more? These do bigger jobs.**
 
----
-
-## Skill Format
-
-Every skill follows a simple structure:
-
-```text
----
-name: skill-name
-description: Clear description and trigger phrases.
----
-
-# Skill Title
-
-## Main Goal
-## Works Best With
-## Welcome Message
-## Workflow
-## Output Format
-## Approval Rules
-```
-
-See [`docs/skill-template.md`](docs/skill-template.md) for a reusable template.
+| If You Want To | Use | Connect |
+|---|---|---|
+| Combine several skills into one job | [`spark-workflow-coordinator`](skills/research-builder/spark-workflow-coordinator/SKILL.md) | Nothing |
+| Be found on Google and in AI answers | [`spark-seo-geo-content-audit`](skills/marketing-growth/spark-seo-geo-content-audit/SKILL.md) | Nothing |
+| Know when a competitor changes something | [`spark-competitor-watch`](skills/marketing-growth/spark-competitor-watch/SKILL.md) | Sheets is helpful |
+| Check a skill before you trust it | [`spark-skill-reviewer`](skills/research-builder/spark-skill-reviewer/SKILL.md) | Nothing |
 
 ---
 
-## Contributing
+## All Gemini Skills
 
-Contributions are welcome through issues and pull requests. New skills should be beginner-friendly, connector-specific when possible, approval-first, and clear enough to copy and test.
+You can also browse the [skills index](skills/README.md) by app, by schedule, or by skills that need no app.
 
-See [`CONTRIBUTING.md`](CONTRIBUTING.md).
+<!-- skills:start -->
+<!-- Made by scripts/build_index.py. Change scripts/catalog.json instead of this list. -->
+
+### 🌟 Start Here
+
+Set up Gemini, stay in control, and plan your day.
+
+| Skill | Use It To | Apps | Approval | Level |
+|---|---|---|---|---|
+| [`spark-setup`](skills/start-here/spark-setup/SKILL.md) | Set up Gemini and choose a first skill | None | Low | Beginner |
+| [`spark-shared-approval-system`](skills/start-here/spark-shared-approval-system/SKILL.md) | Add safe approval rules to any task | None | Low | Beginner |
+| [`spark-daily-brief`](skills/start-here/spark-daily-brief/SKILL.md) | Get a short plan for today | Calendar, Gmail, Tasks, Keep | Low | Beginner |
+
+### 📬 Google Workspace
+
+Skills for Gmail, Calendar, Drive, Docs, Sheets, Slides, Keep, and Tasks.
+
+| Skill | Use It To | Apps | Approval | Level |
+|---|---|---|---|---|
+| [`spark-gmail-command-center`](skills/google-workspace/spark-gmail-command-center/SKILL.md) | Sort my inbox and draft replies | Gmail, Calendar, Tasks | Medium | Beginner |
+| [`spark-calendar-planner`](skills/google-workspace/spark-calendar-planner/SKILL.md) | Plan my week and find focus time | Calendar, Tasks | Medium | Beginner |
+| [`spark-drive-organizer`](skills/google-workspace/spark-drive-organizer/SKILL.md) | Find files and plan a Drive cleanup | Drive | Medium | Beginner |
+| [`spark-docs-generator`](skills/google-workspace/spark-docs-generator/SKILL.md) | Turn messy notes into a clean document | Docs, Drive (all optional) | Low | Beginner |
+| [`spark-sheets-tracker`](skills/google-workspace/spark-sheets-tracker/SKILL.md) | Make a simple tracker in Sheets | Sheets (all optional) | Medium | Beginner |
+| [`spark-slides-builder`](skills/google-workspace/spark-slides-builder/SKILL.md) | Plan a presentation | Slides, Docs (all optional) | Low | Beginner |
+| [`spark-keep-tasks-capture`](skills/google-workspace/spark-keep-tasks-capture/SKILL.md) | Turn a brain dump into a task list | Keep, Tasks (all optional) | Medium | Beginner |
+
+### 💼 Business Workflows
+
+Meetings, clients, money papers, projects, and weekly reviews.
+
+| Skill | Use It To | Apps | Approval | Level |
+|---|---|---|---|---|
+| [`spark-meeting-prep`](skills/business-workflows/spark-meeting-prep/SKILL.md) | Walk into a meeting prepared | Calendar, Gmail, Drive, Docs (all optional) | Low | Beginner |
+| [`spark-inbox-to-tasks`](skills/business-workflows/spark-inbox-to-tasks/SKILL.md) | Turn emails into tasks | Gmail, Tasks | Medium | Beginner |
+| [`spark-client-intake`](skills/business-workflows/spark-client-intake/SKILL.md) | Handle a new client inquiry | Gmail, Sheets, Calendar, Contacts (all optional) | Medium | Advanced |
+| [`spark-receipts-invoices`](skills/business-workflows/spark-receipts-invoices/SKILL.md) | Collect receipts and invoices | Gmail, Drive, Sheets | Medium | Beginner |
+| [`spark-project-status-report`](skills/business-workflows/spark-project-status-report/SKILL.md) 🆕 | Report where a project stands | Drive, Sheets, Gmail, Tasks (all optional) | Low | Advanced |
+| [`spark-weekly-ceo-dashboard`](skills/business-workflows/spark-weekly-ceo-dashboard/SKILL.md) | Review my whole business week | Gmail, Calendar, Tasks, Sheets | Low | Advanced |
+
+### 📣 Creator Workflows
+
+Content ideas, YouTube research, Canva briefs, and photos.
+
+| Skill | Use It To | Apps | Approval | Level |
+|---|---|---|---|---|
+| [`spark-content-engine`](skills/creator-workflows/spark-content-engine/SKILL.md) | Get content ideas, posts, and a calendar | Docs, Sheets, YouTube, Canva (all optional) | Low | Beginner |
+| [`spark-youtube-research`](skills/creator-workflows/spark-youtube-research/SKILL.md) | Research YouTube videos and gaps | YouTube, Docs, Sheets (all optional) | Low | Beginner |
+| [`spark-canva-creative-brief`](skills/creator-workflows/spark-canva-creative-brief/SKILL.md) | Write a design brief for Canva | Canva, Docs (all optional) | Low | Beginner |
+| [`spark-photos-asset-finder`](skills/creator-workflows/spark-photos-asset-finder/SKILL.md) | Find the right photo in Google Photos | Photos | Low | Beginner |
+
+### 📈 Marketing + Growth
+
+SEO, AI answers (GEO), competitors, and website numbers.
+
+| Skill | Use It To | Apps | Approval | Level |
+|---|---|---|---|---|
+| [`spark-seo-geo-content-audit`](skills/marketing-growth/spark-seo-geo-content-audit/SKILL.md) 🆕 | Help a page get found in search and AI answers | Docs, Sheets (all optional) | Low | Beginner |
+| [`spark-competitor-watch`](skills/marketing-growth/spark-competitor-watch/SKILL.md) 🆕 | See what changed at my competitors | Sheets, Docs (all optional) | Low | Advanced |
+| [`spark-analytics-report`](skills/marketing-growth/spark-analytics-report/SKILL.md) 🆕 | Understand my website numbers | Analytics, Sheets, Docs (all optional) | Low | Advanced |
+
+### 🔎 Research + Builder
+
+Research, trips, code, and testing or combining skills.
+
+| Skill | Use It To | Apps | Approval | Level |
+|---|---|---|---|---|
+| [`spark-research-brief`](skills/research-builder/spark-research-brief/SKILL.md) | Research a question with sources | Docs, Drive (all optional) | Low | Beginner |
+| [`spark-maps-trip-planner`](skills/research-builder/spark-maps-trip-planner/SKILL.md) | Plan a trip day by day | Maps, Calendar, Docs (all optional) | Low | Beginner |
+| [`spark-github-repo-analyst`](skills/research-builder/spark-github-repo-analyst/SKILL.md) | Understand a GitHub repo | GitHub, Docs (chats only, not tasks) | Low | Advanced |
+| [`spark-ai-measurement-report`](skills/research-builder/spark-ai-measurement-report/SKILL.md) 🆕 | See what an AI score really checked | Docs, Sheets (all optional) | Low | Advanced |
+| [`spark-skill-reviewer`](skills/research-builder/spark-skill-reviewer/SKILL.md) 🆕 | Check a skill before I use it | None | Low | Advanced |
+| [`spark-workflow-coordinator`](skills/research-builder/spark-workflow-coordinator/SKILL.md) 🆕 | Combine several skills into one job | Docs (all optional) | Medium | Advanced |
+
+<!-- skills:end -->
 
 ---
 
-## License
+## You Stay in Control
 
-See [`LICENSE`](LICENSE).
+| Level | What It Means | Your Yes |
+|---|---|---|
+| **Low** | Read, summarize, draft, and suggest | Not needed |
+| **Medium** | Create or change files, rows, tasks, labels, or calendar blocks | Needed |
+| **High** | Send, share, delete, post, book, buy, or change access | Always needed, one action at a time |
+
+A skill guides Gemini, but it is not a lock. Google says Gemini is designed to ask before it sends messages, deletes data, or makes purchases, and that watching its work yourself is the most important protection. One exception to know: Google says Gemini can change many items in **Google Tasks** at once without asking. The skills here tell it to show you the list first.
+
+Read more: [approval levels](docs/approval-levels.md) · [Google's safety advice](https://support.google.com/gemini/answer/17094507)
+
+---
+
+## Questions
+
+### Is Gemini Spark the same as Gemini Tasks?
+
+Yes. Google tested the feature under the name Spark and then [renamed it Task](https://support.google.com/gemini/answer/17094507). Existing tasks and schedules stayed. This library keeps the word Spark in its skill names, so old links and saved skills still work.
+
+### Are these Gemini skills free?
+
+Yes, every skill here is free to use and change for yourself. You may not sell them. See the [license](LICENSE).
+
+### Do I need a paid Google AI plan?
+
+Not for skills. Google lists skills for people who are 18 or over and signed in. Google also offers Tasks free of charge in many countries. A paid plan gives you more schedules and higher limits. See [compatibility](docs/compatibility.md).
+
+### Can I use them with a work or school account?
+
+Google says Tasks need a personal account for now. Skills also work in Gemini chats. Your company or school may set its own limits.
+
+### Will a skill send emails or delete files without asking me?
+
+The skills tell Gemini to ask first, and Google says Gemini is designed to ask before it sends or deletes. No instruction is perfect, so read each request before you say yes.
+
+### What is the difference between Gems and skills?
+
+Both save instructions. Skills can be used inside any chat or task, and you can use several together. Google says [skills are replacing Gems](https://gemini.google/overview/skills/).
+
+### Why does Gemini not use my skill?
+
+Usually the skill is turned off, or the request does not match its description. Type `/` and choose it by name. More fixes are in [troubleshooting](docs/troubleshooting.md).
+
+### Do these skills work in other AI tools?
+
+`SKILL.md` is a plain text format that other AI tools also read. These skills are written for Gemini and Google apps, and we have not tested them anywhere else.
+
+---
+
+## Help Make It Better
+
+- **Have an idea?** [Suggest a skill](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/issues/new/choose).
+- **Something did not work?** [Tell us what happened](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/issues/new/choose). Please leave out private text.
+- **Want to write one?** Start with the [contributing guide](CONTRIBUTING.md) and the [skill template](docs/skill-template.md).
+- **What changed?** See the [changelog](CHANGELOG.md).
+
+If a skill saved you time, a star helps other people find it.
+
+## License and Credits
+
+Free to use, change, and share with credit. Not for resale. See [`LICENSE`](LICENSE).
+
+> **Unofficial resource:** This project is not affiliated with, sponsored by, or endorsed by Google. The skills and workflows are our own examples, not official Google templates. Google, Gemini, Gmail, Google Workspace, Google Docs, Google Sheets, Google Slides, Google Drive, YouTube, Google Maps, and other product names are trademarks of their respective owners.
