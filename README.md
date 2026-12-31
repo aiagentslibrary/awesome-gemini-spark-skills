@@ -7,6 +7,23 @@
 [Start in 3 Minutes](#start-in-3-minutes) · [Pick a Skill](#pick-your-first-skill) · [All Skills](#all-gemini-skills) · [Workflows](examples/example-spark-workflows.md) · [Schedules](schedules/spark-schedule-ideas.md) · [Questions](#questions)
 
 > **Looking for Gemini Spark?** Google [renamed it Task](https://support.google.com/gemini/answer/17094507). You find it in the Chat and Task switch next to the prompt box. Skills now work in normal Gemini chats too, so you can use this library in both places.
+>
+> **Looking for your Gems?** Google turns them into skills. See [where your Gems went](docs/gems-to-skills.md).
+
+**🆕 New in 2.0:** seven new skills, [sample results](examples/sample-results.md), and [Fresh Start Week](examples/fresh-start-week.md), five skills in five days. [See everything that changed](CHANGELOG.md).
+
+**🔔 Want to hear about new skills?** At the top of this page, choose **Watch**, then **Custom**, then **Releases**.
+
+<!-- facts:start -->
+| At a Glance | |
+|---|---|
+| **What it is** | 29 ready-made Gemini skills. Each one is a `SKILL.md` file |
+| **Price** | Free to use, change, and share. Not for resale |
+| **Works in** | Gemini chats and tasks (tasks were called Gemini Spark) |
+| **Apps** | Calendar, Gmail, Tasks, Keep, Drive, Docs, Sheets, Slides, Contacts, YouTube, Canva, Photos, Analytics, Maps, GitHub |
+| **No app needed** | 20 skills can start from text you paste in |
+| **Last checked** | December 31, 2026, against Google's help pages |
+<!-- facts:end -->
 
 ---
 
@@ -36,13 +53,13 @@ Google explains the three parts like this:
 
 ## Start in 3 Minutes
 
-1. Open a skill below and select **Download raw file**. It saves as `SKILL.md`.
+1. On a computer, open a skill below and select **Download raw file**. It saves as `SKILL.md`.
 2. Go to [gemini.google.com](https://gemini.google.com). In the sidebar, open **Customize**, then **Skills**.
 3. Select **Create**, then **Upload**, and choose the file.
 4. Read it, then select **Create**.
 5. In a chat or a task, type `/` and choose the skill. Paste the prompt from its **Try It First** section.
 
-That first prompt only reads and drafts, so it is a safe way to begin. Full steps for every device: [how to add a skill to Gemini](docs/install-gemini-skills.md).
+That first prompt only reads and drafts, so it is a safe way to begin. On a phone, [paste the text](docs/install-gemini-skills.md#way-2-paste-the-text) instead. More help: [how to add a skill to Gemini](docs/install-gemini-skills.md).
 
 ---
 
@@ -56,6 +73,8 @@ That first prompt only reads and drafts, so it is a safe way to begin. Full step
 | Start each day with a plan | [`spark-daily-brief`](skills/start-here/spark-daily-brief/SKILL.md) | Calendar or Gmail |
 | Get control of your inbox | [`spark-gmail-command-center`](skills/google-workspace/spark-gmail-command-center/SKILL.md) | Gmail |
 | Get help choosing | [`spark-setup`](skills/start-here/spark-setup/SKILL.md) | Nothing |
+
+Want a plan? Follow [Fresh Start Week](examples/fresh-start-week.md), one skill a day for five days.
 
 **Ready for more? These do bigger jobs.**
 
@@ -85,9 +104,9 @@ Set up Gemini, stay in control, and plan your day.
 | [`spark-shared-approval-system`](skills/start-here/spark-shared-approval-system/SKILL.md) | Add safe approval rules to any task | None | Low | Beginner |
 | [`spark-daily-brief`](skills/start-here/spark-daily-brief/SKILL.md) | Get a short plan for today | Calendar, Gmail, Tasks, Keep | Low | Beginner |
 
-### 📬 Google Workspace
+### 📬 Gemini Skills for Gmail, Calendar, and Drive
 
-Skills for Gmail, Calendar, Drive, Docs, Sheets, Slides, Keep, and Tasks.
+Everyday jobs in Google Workspace, plus Docs, Sheets, Slides, Keep, and Tasks.
 
 | Skill | Use It To | Apps | Approval | Level |
 |---|---|---|---|---|
@@ -99,7 +118,7 @@ Skills for Gmail, Calendar, Drive, Docs, Sheets, Slides, Keep, and Tasks.
 | [`spark-slides-builder`](skills/google-workspace/spark-slides-builder/SKILL.md) | Plan a presentation | Slides, Docs (all optional) | Low | Beginner |
 | [`spark-keep-tasks-capture`](skills/google-workspace/spark-keep-tasks-capture/SKILL.md) | Turn a brain dump into a task list | Keep, Tasks (all optional) | Medium | Beginner |
 
-### 💼 Business Workflows
+### 💼 Gemini Skills for Business
 
 Meetings, clients, money papers, projects, and weekly reviews.
 
@@ -112,7 +131,7 @@ Meetings, clients, money papers, projects, and weekly reviews.
 | [`spark-project-status-report`](skills/business-workflows/spark-project-status-report/SKILL.md) 🆕 | Report where a project stands | Drive, Sheets, Gmail, Tasks (all optional) | Low | Advanced |
 | [`spark-weekly-ceo-dashboard`](skills/business-workflows/spark-weekly-ceo-dashboard/SKILL.md) | Review my whole business week | Gmail, Calendar, Tasks, Sheets | Low | Advanced |
 
-### 📣 Creator Workflows
+### 📣 Gemini Skills for Creators
 
 Content ideas, YouTube research, Canva briefs, and photos.
 
@@ -123,7 +142,7 @@ Content ideas, YouTube research, Canva briefs, and photos.
 | [`spark-canva-creative-brief`](skills/creator-workflows/spark-canva-creative-brief/SKILL.md) | Write a design brief for Canva | Canva, Docs (all optional) | Low | Beginner |
 | [`spark-photos-asset-finder`](skills/creator-workflows/spark-photos-asset-finder/SKILL.md) | Find the right photo in Google Photos | Photos | Low | Beginner |
 
-### 📈 Marketing + Growth
+### 📈 Gemini Skills for SEO and Marketing
 
 SEO, AI answers (GEO), competitors, and website numbers.
 
@@ -133,7 +152,7 @@ SEO, AI answers (GEO), competitors, and website numbers.
 | [`spark-competitor-watch`](skills/marketing-growth/spark-competitor-watch/SKILL.md) 🆕 | See what changed at my competitors | Sheets, Docs (all optional) | Low | Advanced |
 | [`spark-analytics-report`](skills/marketing-growth/spark-analytics-report/SKILL.md) 🆕 | Understand my website numbers | Analytics, Sheets, Docs (all optional) | Low | Advanced |
 
-### 🔎 Research + Builder
+### 🔎 Gemini Skills for Research and Code
 
 Research, trips, code, and testing or combining skills.
 
@@ -170,6 +189,18 @@ Read more: [approval levels](docs/approval-levels.md) · [Google's safety advice
 
 Yes. Google tested the feature under the name Spark and then [renamed it Task](https://support.google.com/gemini/answer/17094507). Existing tasks and schedules stayed. This library keeps the word Spark in its skill names, so old links and saved skills still work.
 
+### What are the best Gemini skills to start with?
+
+Start with a problem you have today. For a full inbox, use [`spark-gmail-command-center`](skills/google-workspace/spark-gmail-command-center/SKILL.md). For a busy day, use [`spark-daily-brief`](skills/start-here/spark-daily-brief/SKILL.md). If you do not want to connect an app, use [`spark-docs-generator`](skills/google-workspace/spark-docs-generator/SKILL.md).
+
+### How do I upload a SKILL.md file to Gemini?
+
+On a computer, go to [gemini.google.com](https://gemini.google.com), open **Customize**, then **Skills**, select **Create**, then **Upload**, and choose the file. Google says uploading is not available in the phone app. There, you can create a skill by pasting its name, description, and instructions.
+
+### What happened to my Gemini Gems?
+
+For adults with a personal account, Google [removed Gems on December 17, 2026](https://support.google.com/gemini/answer/18560919) and says it turns them into skills. Look on your Skills page. Some files do not move, and an old Gem often needs a better description. See [Gems to skills](docs/gems-to-skills.md).
+
 ### Are these Gemini skills free?
 
 Yes, every skill here is free to use and change for yourself. You may not sell them. See the [license](LICENSE).
@@ -180,7 +211,7 @@ Not for skills. Google lists skills for people who are 18 or over and signed in.
 
 ### Can I use them with a work or school account?
 
-Google says Tasks need a personal account for now. Skills also work in Gemini chats. Your company or school may set its own limits.
+Tasks need a personal account for now. Google has started to bring skills to work accounts, in the Gemini app and in apps such as Gmail and Docs. Your company or school decides what is turned on. Google says [skills do not sync](https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html) between the two, so you add them in each place.
 
 ### Will a skill send emails or delete files without asking me?
 
@@ -188,7 +219,7 @@ The skills tell Gemini to ask first, and Google says Gemini is designed to ask b
 
 ### What is the difference between Gems and skills?
 
-Both save instructions. Skills can be used inside any chat or task, and you can use several together. Google says [skills are replacing Gems](https://gemini.google/overview/skills/).
+Both save instructions. You had to open a Gem in its own chat. A skill works inside any chat or task, can start by itself when it fits, and can be combined with other skills. Skills are [replacing Gems](docs/gems-to-skills.md).
 
 ### Why does Gemini not use my skill?
 

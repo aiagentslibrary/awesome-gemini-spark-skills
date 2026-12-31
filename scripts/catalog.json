@@ -1,11 +1,12 @@
 {
+  "checked": "December 31, 2026",
   "categories": [
     { "folder": "start-here", "title": "🌟 Start Here", "about": "Set up Gemini, stay in control, and plan your day." },
-    { "folder": "google-workspace", "title": "📬 Google Workspace", "about": "Skills for Gmail, Calendar, Drive, Docs, Sheets, Slides, Keep, and Tasks." },
-    { "folder": "business-workflows", "title": "💼 Business Workflows", "about": "Meetings, clients, money papers, projects, and weekly reviews." },
-    { "folder": "creator-workflows", "title": "📣 Creator Workflows", "about": "Content ideas, YouTube research, Canva briefs, and photos." },
-    { "folder": "marketing-growth", "title": "📈 Marketing + Growth", "about": "SEO, AI answers (GEO), competitors, and website numbers." },
-    { "folder": "research-builder", "title": "🔎 Research + Builder", "about": "Research, trips, code, and testing or combining skills." }
+    { "folder": "google-workspace", "title": "📬 Gemini Skills for Gmail, Calendar, and Drive", "about": "Everyday jobs in Google Workspace, plus Docs, Sheets, Slides, Keep, and Tasks." },
+    { "folder": "business-workflows", "title": "💼 Gemini Skills for Business", "about": "Meetings, clients, money papers, projects, and weekly reviews." },
+    { "folder": "creator-workflows", "title": "📣 Gemini Skills for Creators", "about": "Content ideas, YouTube research, Canva briefs, and photos." },
+    { "folder": "marketing-growth", "title": "📈 Gemini Skills for SEO and Marketing", "about": "SEO, AI answers (GEO), competitors, and website numbers." },
+    { "folder": "research-builder", "title": "🔎 Gemini Skills for Research and Code", "about": "Research, trips, code, and testing or combining skills." }
   ],
   "skills": [
     { "name": "spark-setup", "folder": "start-here", "job": "Set up Gemini and choose a first skill", "apps": [], "approval": "Low", "level": "Beginner" },

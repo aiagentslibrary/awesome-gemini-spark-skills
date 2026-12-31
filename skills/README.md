@@ -16,9 +16,9 @@ Set up Gemini, stay in control, and plan your day.
 | [`spark-shared-approval-system`](start-here/spark-shared-approval-system/SKILL.md) | Add safe approval rules to any task | None | Low | Beginner |
 | [`spark-daily-brief`](start-here/spark-daily-brief/SKILL.md) | Get a short plan for today | Calendar, Gmail, Tasks, Keep | Low | Beginner |
 
-## 📬 Google Workspace
+## 📬 Gemini Skills for Gmail, Calendar, and Drive
 
-Skills for Gmail, Calendar, Drive, Docs, Sheets, Slides, Keep, and Tasks.
+Everyday jobs in Google Workspace, plus Docs, Sheets, Slides, Keep, and Tasks.
 
 | Skill | Use It To | Apps | Approval | Level |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@ Skills for Gmail, Calendar, Drive, Docs, Sheets, Slides, Keep, and Tasks.
 | [`spark-slides-builder`](google-workspace/spark-slides-builder/SKILL.md) | Plan a presentation | Slides, Docs (all optional) | Low | Beginner |
 | [`spark-keep-tasks-capture`](google-workspace/spark-keep-tasks-capture/SKILL.md) | Turn a brain dump into a task list | Keep, Tasks (all optional) | Medium | Beginner |
 
-## 💼 Business Workflows
+## 💼 Gemini Skills for Business
 
 Meetings, clients, money papers, projects, and weekly reviews.
 
@@ -43,7 +43,7 @@ Meetings, clients, money papers, projects, and weekly reviews.
 | [`spark-project-status-report`](business-workflows/spark-project-status-report/SKILL.md) 🆕 | Report where a project stands | Drive, Sheets, Gmail, Tasks (all optional) | Low | Advanced |
 | [`spark-weekly-ceo-dashboard`](business-workflows/spark-weekly-ceo-dashboard/SKILL.md) | Review my whole business week | Gmail, Calendar, Tasks, Sheets | Low | Advanced |
 
-## 📣 Creator Workflows
+## 📣 Gemini Skills for Creators
 
 Content ideas, YouTube research, Canva briefs, and photos.
 
@@ -54,7 +54,7 @@ Content ideas, YouTube research, Canva briefs, and photos.
 | [`spark-canva-creative-brief`](creator-workflows/spark-canva-creative-brief/SKILL.md) | Write a design brief for Canva | Canva, Docs (all optional) | Low | Beginner |
 | [`spark-photos-asset-finder`](creator-workflows/spark-photos-asset-finder/SKILL.md) | Find the right photo in Google Photos | Photos | Low | Beginner |
 
-## 📈 Marketing + Growth
+## 📈 Gemini Skills for SEO and Marketing
 
 SEO, AI answers (GEO), competitors, and website numbers.
 
@@ -64,7 +64,7 @@ SEO, AI answers (GEO), competitors, and website numbers.
 | [`spark-competitor-watch`](marketing-growth/spark-competitor-watch/SKILL.md) 🆕 | See what changed at my competitors | Sheets, Docs (all optional) | Low | Advanced |
 | [`spark-analytics-report`](marketing-growth/spark-analytics-report/SKILL.md) 🆕 | Understand my website numbers | Analytics, Sheets, Docs (all optional) | Low | Advanced |
 
-## 🔎 Research + Builder
+## 🔎 Gemini Skills for Research and Code
 
 Research, trips, code, and testing or combining skills.
 

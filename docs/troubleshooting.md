@@ -10,6 +10,14 @@ Find your problem, then try the fixes in order.
 4. Remove hidden files such as `.DS_Store`. Google says they can make an upload fail.
 5. Still stuck? [Paste the text](install-gemini-skills.md#way-2-paste-the-text) instead.
 
+## There Is No Upload Button
+
+Google says uploading is not available in the phone app. Use a computer, or [paste the text](install-gemini-skills.md#way-2-paste-the-text).
+
+## My Gems Are Gone
+
+For adults with a personal account, Google removed Gems on December 17, 2026. Look for them on your Skills page. Full help: [Gems to skills](gems-to-skills.md).
+
 ## I Cannot Find Skills or Tasks
 
 - In the sidebar, select **More**, then **Customize**, then **Skills**.
@@ -22,6 +30,7 @@ Find your problem, then try the fixes in order.
 2. Open the Skills page and check that it is active.
 3. Say the words from the description. "Plan my week" works better than "help me".
 4. If two skills do similar jobs, turn one off.
+5. Turn off Canvas, Deep Research, and other tools. Google says skills do not work with them yet.
 
 ## Gemini Uses the Wrong Skill
 

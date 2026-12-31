@@ -7,11 +7,14 @@ Each skill has one job, a workflow, an output template, and approval rules, so G
 ## Guides
 
 - [How to add a skill to Gemini](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/docs/install-gemini-skills.md): Upload a SKILL.md file, step by step
+- [Gems to skills](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/docs/gems-to-skills.md): Where Gemini Gems went, what did not move, and how to improve an old Gem
 - [Compatibility](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/docs/compatibility.md): Plans, countries, apps, and limits, with links to Google's help pages
 - [Approval levels](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/docs/approval-levels.md): What Gemini may do alone, and what needs a yes
 - [Troubleshooting](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/docs/troubleshooting.md): Fixes for upload, trigger, app, and schedule problems
 - [Testing skills](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/docs/testing-skills.md): Five checks before you trust a skill
+- [Fresh Start Week](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/examples/fresh-start-week.md): Five skills in five days, with prompts to copy
 - [Example workflows](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/examples/example-spark-workflows.md): Prompts to copy, including skills that work together
+- [Sample results](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/examples/sample-results.md): Four full results, and what happened when all skills were tested
 
 ## Start Here
 
@@ -19,7 +22,7 @@ Each skill has one job, a workflow, an output template, and approval rules, so G
 - [spark-shared-approval-system](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/skills/start-here/spark-shared-approval-system/SKILL.md): Adds one shared set of approval, privacy, and accuracy rules to any Gemini task, so nothing is sent, changed, shared, or deleted without a clear yes. Use when a task touches email, files, calendars, contacts, money, or other people, or together with any other skill.
 - [spark-daily-brief](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/skills/start-here/spark-daily-brief/SKILL.md): Creates a short daily plan from calendar events, priority emails, open tasks, and notes. Use when the user asks for a morning briefing, a plan for today, today's priorities, or a scheduled daily brief.
 
-## Google Workspace
+## Gemini Skills for Gmail, Calendar, and Drive
 
 - [spark-gmail-command-center](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/skills/google-workspace/spark-gmail-command-center/SKILL.md): Sorts Gmail into what needs a reply, what is waiting on someone, and what can wait, then drafts replies for review. Use when the user asks for an inbox summary, email triage, unanswered emails, reply drafts, or a deadline scan.
 - [spark-calendar-planner](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/skills/google-workspace/spark-calendar-planner/SKILL.md): Reviews a calendar, finds conflicts and open time, and proposes realistic time blocks. Use when the user wants to plan a day or week, find focus time, fix a double booking, or draft a calendar event.
@@ -29,7 +32,7 @@ Each skill has one job, a workflow, an output template, and approval rules, so G
 - [spark-slides-builder](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/skills/google-workspace/spark-slides-builder/SKILL.md): Turns ideas, documents, notes, or research into a clear slide outline with titles, short slide text, visuals, and speaker notes. Use when the user wants to create Google Slides, plan a presentation or pitch deck, or turn a document into slides.
 - [spark-keep-tasks-capture](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/skills/google-workspace/spark-keep-tasks-capture/SKILL.md): Turns notes, brain dumps, and meeting notes into a short, clean list of real tasks grouped by project. Use when the user pastes messy notes, wants an action list, or wants to save items to Google Tasks or Google Keep.
 
-## Business Workflows
+## Gemini Skills for Business
 
 - [spark-meeting-prep](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/skills/business-workflows/spark-meeting-prep/SKILL.md): Prepares a one-page meeting brief with context, an agenda, and good questions, then drafts the follow-up. Use when the user has a meeting coming up, needs an agenda, wants background on a call, or needs a follow-up email after a meeting.
 - [spark-inbox-to-tasks](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/skills/business-workflows/spark-inbox-to-tasks/SKILL.md): Finds the emails that ask for something, turns each request into a short task with its due date and source, and waits for approval before adding it. Use when the user wants to turn emails into tasks, pull action items from Gmail, or build a to-do list from an inbox.
@@ -38,20 +41,20 @@ Each skill has one job, a workflow, an output template, and approval rules, so G
 - [spark-project-status-report](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/skills/business-workflows/spark-project-status-report/SKILL.md): Builds a one-page status report for one project with progress, risks, decisions, and owners, and shows the proof for each point. Use when the user needs a project update, a status report for a client or a boss, a risk list, or wants to know what is late or blocked.
 - [spark-weekly-ceo-dashboard](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/skills/business-workflows/spark-weekly-ceo-dashboard/SKILL.md): Summarizes a business week into wins, risks, follow-ups, numbers, and next week's three priorities. Use when the user asks for a weekly review, a CEO or founder dashboard, a Monday briefing, or a summary of the whole business week.
 
-## Creator Workflows
+## Gemini Skills for Creators
 
 - [spark-content-engine](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/skills/creator-workflows/spark-content-engine/SKILL.md): Turns one idea, note, or article into hooks, posts, a content calendar, and repurposed versions for each platform. Use when the user needs content ideas, a content calendar, social post drafts, a newsletter, or wants to repurpose a blog post or video.
 - [spark-youtube-research](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/skills/creator-workflows/spark-youtube-research/SKILL.md): Researches YouTube videos and channels, then reports common themes, title patterns, audience questions, and content gaps with a link for each point. Use when the user wants video ideas, YouTube competitor research, a niche overview, or notes from a video.
 - [spark-canva-creative-brief](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/skills/creator-workflows/spark-canva-creative-brief/SKILL.md): Turns a content idea into a Canva-ready design brief with size, on-design text, layout, colors, and an asset list. Use when the user needs a social graphic, carousel, YouTube thumbnail, cover, worksheet, or clear directions for a designer.
 - [spark-photos-asset-finder](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/skills/creator-workflows/spark-photos-asset-finder/SKILL.md): Searches Google Photos for a specific subject, place, or time and returns a short list of pictures that fit the purpose. Use when the user needs photos for a post, presentation, website, trip recap, or memory project.
 
-## Marketing + Growth
+## Gemini Skills for SEO and Marketing
 
 - [spark-seo-geo-content-audit](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/skills/marketing-growth/spark-seo-geo-content-audit/SKILL.md): Audits a web page or draft for search engines (SEO) and AI answers (GEO), then returns the five best fixes with ready-to-use titles, descriptions, and answers. Use when the user wants a page to rank higher, needs an SEO title or meta description, wants to be found in AI Overviews or chatbots, or is about to publish an article.
 - [spark-competitor-watch](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/skills/marketing-growth/spark-competitor-watch/SKILL.md): Compares competitors' public pages with a saved baseline and reports only what changed, with a link and date for each change. Use when the user wants to track competitors, monitor pricing or product changes, run a weekly market check, or compare rivals side by side.
 - [spark-analytics-report](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/skills/marketing-growth/spark-analytics-report/SKILL.md): Turns Google Analytics numbers or a spreadsheet export into a plain-English report with what changed, how sure the reason is, and what to do next. Use when the user asks how a website is doing, wants a weekly or monthly traffic report, needs to explain a drop or a spike, or shares an analytics export.
 
-## Research + Builder
+## Gemini Skills for Research and Code
 
 - [spark-research-brief](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/skills/research-builder/spark-research-brief/SKILL.md): Researches a question across the web and the user's own files, then writes a short brief with sources, dates, and how sure each finding is. Use when the user asks to research a topic, compare options, scan a market, or summarize several sources.
 - [spark-maps-trip-planner](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/skills/research-builder/spark-maps-trip-planner/SKILL.md): Builds a realistic day-by-day trip plan with places grouped by area, travel times, and a booking checklist. Use when the user wants to plan a trip, make an itinerary, organize places for a day out, or prepare a group trip.

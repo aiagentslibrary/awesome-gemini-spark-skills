@@ -5,7 +5,7 @@ Run this after you add or change a skill:
 
     python3 scripts/build_index.py
 
-It writes skills/README.md and llms.txt, and the skill tables inside README.md.
+It writes skills/README.md and llms.txt, and the quick facts and skill tables inside README.md.
 It needs only Python 3. Nothing to install.
 """
 
@@ -88,8 +88,24 @@ def skills_readme(data):
     return out
 
 
+def facts(data):
+    skills, names = data["skills"], []
+    for s in skills:
+        names += [a for a in s["apps"] if a not in names]
+    free = sum(1 for s in skills if s.get("no_app") or not s["apps"])
+    return ("| At a Glance | |\n|---|---|\n"
+            f"| **What it is** | {len(skills)} ready-made Gemini skills. Each one is a `SKILL.md` file |\n"
+            "| **Price** | Free to use, change, and share. Not for resale |\n"
+            "| **Works in** | Gemini chats and tasks (tasks were called Gemini Spark) |\n"
+            f"| **Apps** | {', '.join(names)} |\n"
+            f"| **No app needed** | {free} skills can start from text you paste in |\n"
+            f"| **Last checked** | {data['checked']}, against Google's help pages |\n")
+
+
 def main_readme(data):
     text = (ROOT / "README.md").read_text(encoding="utf-8")
+    text = re.sub(r"(?s)<!-- facts:start -->.*?<!-- facts:end -->",
+                  lambda m: f"<!-- facts:start -->\n{facts(data)}<!-- facts:end -->", text)
     block = f"<!-- skills:start -->\n{NOTE}\n\n{tables(data, 'skills/', '###')}<!-- skills:end -->"
     return re.sub(r"(?s)<!-- skills:start -->.*?<!-- skills:end -->", lambda m: block, text)
 
@@ -104,11 +120,14 @@ def llms(data):
     out += "## Guides\n\n"
     for path, title, about in [
         ("docs/install-gemini-skills.md", "How to add a skill to Gemini", "Upload a SKILL.md file, step by step"),
+        ("docs/gems-to-skills.md", "Gems to skills", "Where Gemini Gems went, what did not move, and how to improve an old Gem"),
         ("docs/compatibility.md", "Compatibility", "Plans, countries, apps, and limits, with links to Google's help pages"),
         ("docs/approval-levels.md", "Approval levels", "What Gemini may do alone, and what needs a yes"),
         ("docs/troubleshooting.md", "Troubleshooting", "Fixes for upload, trigger, app, and schedule problems"),
         ("docs/testing-skills.md", "Testing skills", "Five checks before you trust a skill"),
+        ("examples/fresh-start-week.md", "Fresh Start Week", "Five skills in five days, with prompts to copy"),
         ("examples/example-spark-workflows.md", "Example workflows", "Prompts to copy, including skills that work together"),
+        ("examples/sample-results.md", "Sample results", "Four full results, and what happened when all skills were tested"),
     ]:
         out += f"- [{title}]({SITE}{path}): {about}\n"
     for cat in data["categories"]:

@@ -29,7 +29,7 @@ The biggest update so far. All 22 skills were improved one by one, seven were ad
 ### Corrected
 
 - Gemini Spark is now called Task in Gemini. The guides explain both names.
-- You can upload a `SKILL.md` file. The old guide only explained copy and paste.
+- You can upload a `SKILL.md` file on a computer. The old guide only explained copy and paste, which is still the way to do it on a phone.
 - Google Photos is search only, and the GitHub app works in chats only and does not list opening issues or pull requests.
 - Google does not list moving files or making folders in Drive, so that skill now gives you a checklist.
 - OpenStax was removed, because it is not on Google's current app list.
@@ -37,6 +37,8 @@ The biggest update so far. All 22 skills were improved one by one, seven were ad
 
 ### New Guides and Tools
 
+- [Gems to skills](docs/gems-to-skills.md): where your Gems went, and how to improve them
+- [Fresh Start Week](examples/fresh-start-week.md): five skills in five days
 - Guides for [adding a skill](docs/install-gemini-skills.md), [compatibility](docs/compatibility.md), [testing](docs/testing-skills.md), and [troubleshooting](docs/troubleshooting.md)
 - An [index](skills/README.md) by job, app, and schedule
 - [Example workflows](examples/example-spark-workflows.md) that use several skills together, and [sample results](examples/sample-results.md)
