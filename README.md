@@ -203,7 +203,9 @@ For adults with a personal account, Google [removed Gems on December 17, 2026](h
 
 ### Are these Gemini skills free?
 
-Yes, every skill here is free to use and change for yourself. You may not sell them. See the [license](LICENSE).
+**Yes. All 29 Gemini skills in Awesome Gemini Spark Skills are free to copy, use, and change, with no sign-up, trial, or payment to us.** You may not sell these skills. See our [license](LICENSE) here.
+
+These skills are made and kept free by [AI Agents Library](https://www.aiagentslibrary.com/). It also has an excellent paid membership on its website, with more skill files, training, and setup help. The membership is separate and optional.
 
 ### Do I need a paid Google AI plan?
 
