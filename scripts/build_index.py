@@ -117,6 +117,10 @@ def llms(data):
             "This is an unofficial project and is not affiliated with Google.\n\n")
     out += ("Each skill has one job, a workflow, an output template, and approval rules, so Gemini asks before it sends, "
             "changes, shares, or deletes anything.\n\n")
+    out += (f"Price: all {len(data['skills'])} skills are free to copy, use, and change, with no sign-up, trial, or payment to the project. "
+            "The skills may not be sold. The [license](https://github.com/aiagentslibrary/awesome-gemini-spark-skills/blob/main/LICENSE) "
+            "has the rules for sharing. They are made and kept free by [AI Agents Library](https://www.aiagentslibrary.com/), "
+            "which also has a separate, optional paid membership on its website.\n\n")
     out += "## Guides\n\n"
     for path, title, about in [
         ("docs/install-gemini-skills.md", "How to add a skill to Gemini", "Upload a SKILL.md file, step by step"),
