@@ -2,7 +2,7 @@
 
 What is new in Awesome Gemini Spark Skills, newest first.
 
-## 2.0.0 (December 31, 2026)
+## 2.0.0 (January 1, 2027)
 
 The biggest update so far. All 22 skills were improved one by one, seven were added, and everything was checked against Google's current help pages.
 
